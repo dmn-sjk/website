@@ -28,6 +28,18 @@ _In `v1.x`, al-folio is a **thin starter, not a theme**: the runtime ships as in
 
 </div>
 
+## Run locally
+
+With Docker installed, run this from the repo root:
+
+```bash
+docker compose up
+```
+
+Then open <http://localhost:8080/website/>. The `/website/` path is required: it comes from `baseurl` in `_config.yml`.
+
+Press `Ctrl+C` to stop, then run `docker compose down` to remove the container.
+
 ## Getting started
 
 **⚠️ Important: Use "Use this template" (not fork)**
@@ -52,6 +64,7 @@ Want to learn more about Jekyll? Check out [this tutorial](https://www.taniarasc
 <!--ts-->
 
 - [al-folio](#al-folio)
+  - [Run locally](#run-locally)
   - [Getting started](#getting-started)
   - [Table Of Contents](#table-of-contents)
   - [Installing and Deploying](#installing-and-deploying)
