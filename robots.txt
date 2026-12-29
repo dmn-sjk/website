@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://website.github.io/sitemap.xml
+Sitemap: https://dmn-sjk.github.io/website/sitemap.xml
